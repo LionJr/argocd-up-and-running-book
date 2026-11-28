@@ -23,7 +23,7 @@ postgresql:
   image:
     repository: postgres
     pullPolicy: IfNotPresent
-    tag: "latest"
+    tag: "18"
   secret:
     name: postgresql-db-secret
     username: postgres
