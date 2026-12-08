@@ -4,7 +4,7 @@ gitea:
   gitea:
     admin:
       username: "gitea_admin"
-      password: "Argocdupandrunning1234@"
+      password: "arslan0101"
       email: "gitea@upandrunning.local"
   service:
     ssh:
