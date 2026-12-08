@@ -27,3 +27,4 @@ secrets.yaml
 *.log
 tmp/
 temp/
+/ch09/playground/
