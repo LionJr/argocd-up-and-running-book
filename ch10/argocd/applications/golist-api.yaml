@@ -8,10 +8,10 @@ metadata:
 spec:
   source:
     path: ch10/apps/golist-api
-    repoURL: 'https://github.com/sabre1041/argocd-up-and-running-book'
+    repoURL: 'https://github.com/LionJr/argocd-up-and-running-book'
     targetRevision: main
   destination:
-    namespace: golist
+    namespace: golist-app-of-apps
     server: 'https://kubernetes.default.svc'
   project: default
   syncPolicy:

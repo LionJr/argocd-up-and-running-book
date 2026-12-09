@@ -11,7 +11,7 @@ patches:
 - patch: |-
     - op: replace
       path: /data/config.json
-      value: '{"api": "http://golist-api.7f000001.nip.io/api/products"}'
+      value: '{"api": "http://golist-api-ch10.7f000001.nip.io/api/products"}'
   target:
     kind: ConfigMap
     name: golist-frontend-config
