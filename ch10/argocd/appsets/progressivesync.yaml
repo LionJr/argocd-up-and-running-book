@@ -40,12 +40,12 @@ spec:
     spec:
       project: default
       source:
-        repoURL: 'https://github.com/sabre1041/argocd-up-and-running-book'
+        repoURL: 'https://github.com/LionJr/argocd-up-and-running-book'
         targetRevision: main
         path: '{{path}}'
       destination:
         name: in-cluster
-        namespace: golist
+        namespace: golist-app-of-apps
       syncPolicy:
         automated:
           prune: true
