@@ -10,6 +10,10 @@ spec:
     path: ch10/apps/golist-db
     repoURL: 'https://github.com/LionJr/argocd-up-and-running-book'
     targetRevision: main
+    helm:
+      parameters:
+        - name: mariadb.auth.existingSecret
+          value: golist-db-credentials
   destination:
     namespace: golist-app-of-apps
     server: 'https://kubernetes.default.svc'
