@@ -6,4 +6,4 @@ mariadb:
   auth:
     database: "golist"
     username: "golist"
-    password: "golist"
+    existingSecret: golist-db-credentials
